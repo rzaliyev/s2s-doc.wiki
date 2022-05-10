@@ -1,6 +1,6 @@
 ## List of documentation content
 
-* Overview
+* [Overview](https://github.com/rzaliyev/s2s-doc/wiki/Architecture#overview)
 * Major blocks description
 * Data handling
 * User interface modularizing
