@@ -1,3 +1,5 @@
+# Architecture
+
 ## List of documentation content
 
 * [Overview](https://github.com/rzaliyev/s2s-doc/wiki/Architecture#overview)
@@ -17,4 +19,5 @@
 * Buy-vs.-build decisions
 
 ## Overview
+
 Here we shall introduce S2S system high level overview
