@@ -4,7 +4,7 @@
 
 * Comply with upstream API:
   * OpenRTB standard API
-  * Proprietary Publisher API 
+  * Proprietary Publisher API
 * Comply with downstream API:
   * OpenRTB standard API
   * Proprietary Advertiser API

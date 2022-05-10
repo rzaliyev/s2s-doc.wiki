@@ -20,4 +20,4 @@
 
 ## Overview
 
-Here we shall introduce S2S system high level overview
+Squid AdX currently has the following architecture.

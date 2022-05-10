@@ -1,6 +1,6 @@
 # Home
 
-**Squid S2S (Server to Server) system** is designed to serve ads from advertiser to publishers with focus on interoperability, robustness and configuration flexibility.
+**Squid Ad Exchange (AdX)** is a private platform that provides ability for advertisers (demand side platforms, DSP) and publishers (supply side platforms, SSP) connect to sell and purchase ad inventory.
 
 ## Resources
 
